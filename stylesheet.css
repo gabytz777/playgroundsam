@@ -1,7 +1,6 @@
 html {
   border: 3px solid rgb(0, 0, 0);
-  color-scheme: light dark;
-  background-color: light-dark(rgb(0, 0, 0), Canvas);
+  color-scheme: dark;
 }
 
 .youtube, .roblox, .twitter, .steam, .pronouns {
