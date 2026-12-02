@@ -1,102 +1,447 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="icon" href="catulige.png">
     <title>samulige tomfooleries</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        overflow: hidden;
+        background-color: rgb(255, 241, 222);
+        font-family: Arial, Helvetica, sans-serif;
+        text-align: center;
+      }
+
+      #stage {
+        position: fixed;
+        inset: 0;
+        overflow: hidden;
+        touch-action: none;
+        user-select: none;
+        -webkit-user-select: none;
+        -webkit-touch-callout: none;
+      }
+
+      #stage.grabbed {
+        cursor: grabbing;
+      }
+
+      #content {
+        position: absolute;
+        inset: 0;
+      }
+
+      #content > * {
+        cursor: grab;
+        -webkit-user-drag: none;
+      }
+
+      #content img,
+      #content video {
+        max-width: 100%;
+        height: auto;
+        -webkit-user-drag: none;
+        user-select: none;
+      }
+
+      #content .dragging {
+        cursor: grabbing;
+        filter: drop-shadow(0 12px 16px rgba(0, 0, 0, 0.3));
+      }
+    </style>
   </head>
-  
-  <body style="background-color: rgb(255, 241, 222); font-family:Arial, Helvetica, sans-serif; text-align: center;">
-    <h1 style="font-size: 500%; font-family: 'Times New Roman', Times, serif;">SAMULIGES AWESOME WEBSITE</h1>
-    <h3>make sure to follow <a href="https://x.com/qpoisoned">my friend poisoned</a> hes lowkey hosting the website</h3>
-    <p style="color: rgb(255 241 222); font-size: 10%;">main page isnt made by me tho!!!!!!! only this website!!</p>
 
-    <hr>
-    <hr>
+  <body>
+    <div id="stage">
+      <div id="content">
+        <h1 style="font-size: 500%; font-family: 'Times New Roman', Times, serif;">SAMULIGES AWESOME WEBSITE</h1>
+        <h3>make sure to follow <a href="https://x.com/qpoisoned">my friend poisoned</a> hes lowkey hosting the website</h3>
+        <p style="color: rgb(255 241 222); font-size: 10%;">main page isnt made by me tho!!!!!!! only this website!!</p>
 
-    <p style="font-size: 250%;">
-      <a href="https://youtube.com/@samulige/">imagine if you subscribed to my youtube channel haha thatd be so cool haha</a>
-    </p>
+        <hr>
+        <hr>
 
-    <img src="channelwarrow.png" width="1200">
+        <p style="font-size: 250%;">
+          <a href="https://youtube.com/@samulige/">imagine if you subscribed to my youtube channel haha thatd be so cool haha</a>
+        </p>
 
-    <video controls width="350">
-      <source src="jester.mp4" type="video/mp4">
-    </video>
+        <img src="channelwarrow.png" width="1200" alt="channel warrow">
 
-    <img src="rawmeat.png" width="300">
-    <img src="amber.png" width="500">
-    <img src="dn1u.png" width="500">
+        <video controls width="350">
+          <source src="jester.mp4" type="video/mp4">
+        </video>
 
-    <hr>
-    <hr>
+        <img src="rawmeat.png" width="300" alt="raw meat">
+        <img src="amber.png" width="500" alt="amber">
+        <img src="dn1u.png" width="500" alt="dn1u">
 
-    <h1 style="font-size: 500%;">STRAWPAGE....</h1>
-    <p style="font-size: 250%;">
-      <a href="https://samulige.straw.page">SEND ME A GIMMICK OR A DRAWING ANYTHING PLEASE IM STARVING HELP HELP IM GONNA DIE IT HURTS HLPE</a>
-    </p>
-    <p>You can even give suggestions to the website. Or youtube video ideas Please Im Desperate Pleas</p>
-    <img src="strawpage.png">
+        <hr>
+        <hr>
 
-    <hr>
-    <hr>
+        <h1 style="font-size: 500%;">STRAWPAGE....</h1>
+        <p style="font-size: 250%;">
+          <a href="https://samulige.straw.page">SEND ME A GIMMICK OR A DRAWING ANYTHING PLEASE IM STARVING HELP HELP IM GONNA DIE IT HURTS HLPE</a>
+        </p>
+        <p>You can even give suggestions to the website. Or youtube video ideas Please Im Desperate Pleas</p>
+        <img src="strawpage.png" alt="strawpage">
 
-    <h1 style="font-size: 500%;">TREE OF LINKS....</h1>
-    <p>call that <abbr title="do you get it haha its like. its like a website right . and the website has different social media links. of somebody. so its like a tree of links yknow. like a linktree haha. hah .aha.">linktree</abbr> haha get it</p>
-    
-    <p style="font-size: 250%;">
-      <a href="https://youtube.com/@samulige/">YOUTUBE CHANNEL</a>
-    </p>
-    <img src="samulige.jpg" width="250" alt="artist: ginandtinic (this was commissioned like 4 years ago idunno if thats their new username)">
-    <p>reasons to subscribe:</p>
-    <ol>
-      <li>i make awesome videos - samulige 2029</li>
-      <li>my upload schedule is like horrible which must mean i work on bangers and am fully dedicated to the channel</li>
-      <li>im listening to a song while coding this whys this lowkey a banger hold on</li>
-    </ol>
+        <hr>
+        <hr>
 
-    <p style="font-size: 250%;">
-      <a href="https://roblox.com/users/3218137054/profile">ROBLOX ACCOUNT</a>
-    </p>
-    <img src="robloxulige.png" width="250">
-    <p>reasons to follow:</p>
-    <ol>
-      <li>Look At How Moe I Look Bro I look So Cute</li>
-      <li>Im cool and make cool things</li>
-    </ol>
+        <h1 style="font-size: 500%;">TREE OF LINKS....</h1>
+        <p>call that <abbr title="do you get it haha its like. its like a website right . and the website has different social media links. of somebody. so its like a tree of links yknow. like a linktree haha. hah .aha.">linktree</abbr> haha get it</p>
 
-    <p style="font-size: 250%;">
-      <a href="https://x.com/altulige">TWITTER TWEETS</a>
-    </p>
-    <img src="twitterulige.jpg" width="250" alt="artist: heileyh (THE GOAT)">
-    <p>reasons to Like Repost and Follow:</p>
-    <ol>
-      <li>Yeah so im basically just an industry plant. I have like over 120 hit tweets and im not proud of it</li>
-      <li>I only have like 5 words in my vocabulary:</li>
-    </ol>
-    <ul>
-      <li>awesome / awesomesauce</li>
-      <li>peak</li>
-      <li>stop</li>
-      <li>yo</li>
-    </ul>
+        <p style="font-size: 250%;">
+          <a href="https://youtube.com/@samulige/">YOUTUBE CHANNEL</a>
+        </p>
+        <img src="samulige.jpg" width="250" alt="artist: ginandtinic (this was commissioned like 4 years ago idunno if thats their new username)">
+        <p>reasons to subscribe:</p>
+        <ol>
+          <li>i make awesome videos - samulige 2029</li>
+          <li>my upload schedule is like horrible which must mean i work on bangers and am fully dedicated to the channel</li>
+          <li>im listening to a song while coding this whys this lowkey a banger hold on</li>
+        </ol>
 
-    <p style="font-size: 250%;">
-      <a href="https://steamcommunity.com/profiles/76561199304070775">STEAM PROFILE</a>
-    </p>
-    <img src="steamulige.jpg" width="250" alt="artist: diogueraxd (THE GOATEST)">
-    <p>reasons to friend me i think:</p>
-    <ol>
-      <li>you can like. be my friend. is that not cool</li>
-      <li>I Dont Know Man</li>
-    </ol>
+        <p style="font-size: 250%;">
+          <a href="https://roblox.com/users/3218137054/profile">ROBLOX ACCOUNT</a>
+        </p>
+        <img src="robloxulige.png" width="250" alt="roblox ulige">
+        <p>reasons to follow:</p>
+        <ol>
+          <li>Look At How Moe I Look Bro I look So Cute</li>
+          <li>Im cool and make cool things</li>
+        </ol>
 
-	  <p>psst dont listen to him above please im in his basement HELP ME AHHH</p>
-    <p>Hi guys sam here the message above me is poisoned I do not have anyone trapped in my basement I Promise</p>
+        <p style="font-size: 250%;">
+          <a href="https://x.com/altulige">TWITTER TWEETS</a>
+        </p>
+        <img src="twitterulige.jpg" width="250" alt="artist: heileyh (THE GOAT)">
+        <p>reasons to Like Repost and Follow:</p>
+        <ol>
+          <li>Yeah so im basically just an industry plant. I have like over 120 hit tweets and im not proud of it</li>
+          <li>I only have like 5 words in my vocabulary:</li>
+        </ol>
+        <ul>
+          <li>awesome / awesomesauce</li>
+          <li>peak</li>
+          <li>stop</li>
+          <li>yo</li>
+        </ul>
 
-    <hr>
-    <hr>
+        <p style="font-size: 250%;">
+          <a href="https://steamcommunity.com/profiles/76561199304070775">STEAM PROFILE</a>
+        </p>
+        <img src="steamulige.jpg" width="250" alt="artist: diogueraxd (THE GOATEST)">
+        <p>reasons to friend me i think:</p>
+        <ol>
+          <li>you can like. be my friend. is that not cool</li>
+          <li>I Dont Know Man</li>
+        </ol>
 
-    <p>Lorem Ipsum</p>
-    <img src="samulige.jpg" alt="Gayest Of All Time (GOAT)" width="500" height="750">
+        <p>psst dont listen to him above please im in his basement HELP ME AHHH</p>
+        <p>Hi guys sam here the message above me is poisoned I do not have anyone trapped in my basement I Promise</p>
+
+        <hr>
+        <hr>
+
+        <p>Lorem Ipsum</p>
+        <img src="samulige.jpg" alt="Gayest Of All Time (GOAT)" width="500" height="750">
+      </div>
+    </div>
+
+    <script src="vendor/matter.min.js"></script>
+    <script>
+      (function () {
+        const stage = document.getElementById('stage');
+        const content = document.getElementById('content');
+
+        const M = window.Matter;
+        const { Engine, Bodies, Body, Composite, Constraint, Query, Vector, Sleeping } = M;
+
+        const els = Array.from(content.children);
+        const baseStyles = els.map((el) => el.getAttribute('style') || '');
+        const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        let engine = null;
+        let world = null;
+        let items = [];
+        let rafId = 0;
+        let drag = null;
+        let dragBody = null;
+        let dragStart = null;
+        let dragDistance = 0;
+        let suppressClick = false;
+        let topZ = 100;
+        let lastFrame = 0;
+
+        const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
+        const rand = (min, max) => min + Math.random() * (max - min);
+
+        function resetStyles() {
+          els.forEach((el, i) => el.setAttribute('style', baseStyles[i]));
+        }
+
+        function teardown() {
+          if (rafId) cancelAnimationFrame(rafId);
+          rafId = 0;
+          lastFrame = 0;
+          drag = null;
+          dragBody = null;
+          dragStart = null;
+          items = [];
+
+          if (engine) {
+            Composite.clear(world, false, true);
+            Engine.clear(engine);
+          }
+
+          engine = null;
+          world = null;
+        }
+
+        function place(body) {
+          body.el.style.transform =
+            'translate3d(' +
+            (body.position.x - body.elWidth / 2) +
+            'px, ' +
+            (body.position.y - body.elHeight / 2) +
+            'px, 0) rotate(' +
+            body.angle +
+            'rad) scale(' +
+            body.tileScale +
+            ')';
+        }
+
+        function build() {
+          teardown();
+
+          const width = stage.clientWidth;
+          const height = stage.clientHeight;
+
+          // Measure everything with a tight box so the physics tiles match the
+          // actual content instead of stretching across the whole page. Images
+          // and the video keep their own width so the original sizing survives.
+          els.forEach((el) => {
+            if (el.tagName === 'HR' || el.tagName === 'IMG' || el.tagName === 'VIDEO') return;
+            el.style.width = 'fit-content';
+            el.style.maxWidth = '100%';
+            el.style.margin = '0';
+          });
+
+          const sizes = els.map((el) => {
+            const rect = el.getBoundingClientRect();
+            return {
+              width: Math.max(rect.width, 6),
+              height: Math.max(rect.height, 4)
+            };
+          });
+
+          const totalArea = sizes.reduce((sum, size) => sum + size.width * Math.max(size.height, 12), 0);
+          const scale = clamp(Math.sqrt((width * height * 0.72) / totalArea), 0.26, 1);
+
+          els.forEach((el, i) => {
+            const size = sizes[i];
+            el.style.position = 'absolute';
+            el.style.left = '0px';
+            el.style.top = '0px';
+            el.style.margin = '0';
+            el.style.width = size.width + 'px';
+            el.style.maxWidth = 'none';
+            el.style.transformOrigin = '50% 50%';
+            el.style.willChange = 'transform';
+            el.style.zIndex = String(10 + i);
+          });
+
+          engine = Engine.create({ enableSleeping: true });
+          world = engine.world;
+          engine.gravity.y = 1;
+          engine.positionIterations = 8;
+          engine.velocityIterations = 6;
+
+          const wallOptions = { isStatic: true, friction: 0.9, restitution: 0 };
+          Composite.add(world, [
+            Bodies.rectangle(width / 2, height + 60, width * 3, 120, wallOptions),
+            Bodies.rectangle(-60, height / 2, 120, height * 4, wallOptions),
+            Bodies.rectangle(width + 60, height / 2, 120, height * 4, wallOptions)
+          ]);
+
+          items = els.map((el, i) => {
+            const size = sizes[i];
+            const bodyWidth = Math.max(size.width * scale, 5);
+            const bodyHeight = Math.max(size.height * scale, 6);
+
+            const body = Bodies.rectangle(
+              clamp(rand(bodyWidth / 2 + 4, width - bodyWidth / 2 - 4), 4, Math.max(4, width - 4)),
+              -(bodyHeight / 2 + rand(20, height * 0.55)),
+              bodyWidth,
+              bodyHeight,
+              {
+                angle: rand(-0.45, 0.45),
+                restitution: 0.12,
+                friction: 0.55,
+                frictionStatic: 0.8,
+                frictionAir: 0.012,
+                density: 0.001,
+                chamfer: { radius: Math.min(4, bodyWidth / 4, bodyHeight / 4) }
+              }
+            );
+
+            body.el = el;
+            body.elWidth = size.width;
+            body.elHeight = size.height;
+            body.tileScale = scale;
+            body.domIndex = i;
+            body.z = 10 + i;
+
+            Body.setAngularVelocity(body, rand(-0.06, 0.06));
+            return body;
+          });
+
+          Composite.add(world, items);
+          items.forEach(place);
+
+          if (reduceMotion) {
+            for (let i = 0; i < 500; i += 1) Engine.update(engine, 16.666);
+            items.forEach(place);
+          }
+
+          lastFrame = 0;
+          rafId = requestAnimationFrame(frame);
+        }
+
+        function frame(now) {
+          const delta = lastFrame ? Math.min(now - lastFrame, 40) : 16.666;
+          lastFrame = now;
+
+          Engine.update(engine, delta);
+
+          for (let i = 0; i < items.length; i += 1) place(items[i]);
+
+          rafId = requestAnimationFrame(frame);
+        }
+
+        function toStagePoint(event) {
+          return { x: event.clientX, y: event.clientY };
+        }
+
+        stage.addEventListener('pointerdown', (event) => {
+          if (drag || !engine) return;
+          if (event.pointerType === 'mouse' && event.button !== 0) return;
+
+          const video = event.target.closest('video');
+          if (video) {
+            const rect = video.getBoundingClientRect();
+            // Leave the native video controls clickable.
+            if (event.clientY > rect.bottom - 44) return;
+          }
+
+          const point = toStagePoint(event);
+          const hits = Query.point(items, point);
+          if (!hits.length) return;
+
+          hits.sort((a, b) => b.z - a.z);
+          const body = hits[0];
+
+          dragBody = body;
+          dragStart = point;
+          dragDistance = 0;
+          suppressClick = false;
+
+          if (body.isSleeping) Sleeping.set(body, false);
+          body.z = ++topZ;
+          body.el.style.zIndex = String(body.z);
+          body.el.classList.add('dragging');
+          stage.classList.add('grabbed');
+
+          const localPoint = Vector.rotate(Vector.sub(point, body.position), -body.angle);
+
+          drag = Constraint.create({
+            pointA: point,
+            bodyB: body,
+            pointB: localPoint,
+            stiffness: 0.22,
+            damping: 0.12,
+            length: 0,
+            render: { visible: false }
+          });
+
+          Composite.add(world, drag);
+        });
+
+        window.addEventListener(
+          'pointermove',
+          (event) => {
+            if (!drag) return;
+
+            drag.pointA.x = event.clientX;
+            drag.pointA.y = event.clientY;
+
+            if (dragStart) {
+              const dx = event.clientX - dragStart.x;
+              const dy = event.clientY - dragStart.y;
+              dragDistance = Math.max(dragDistance, Math.hypot(dx, dy));
+            }
+
+            if (dragDistance > 8) suppressClick = true;
+            event.preventDefault();
+          },
+          { passive: false }
+        );
+
+        function endDrag() {
+          if (!drag) return;
+
+          Composite.remove(world, drag);
+          drag = null;
+
+          if (dragBody) {
+            dragBody.el.classList.remove('dragging');
+            dragBody = null;
+          }
+
+          stage.classList.remove('grabbed');
+        }
+
+        window.addEventListener('pointerup', endDrag);
+        window.addEventListener('pointercancel', endDrag);
+
+        stage.addEventListener(
+          'click',
+          (event) => {
+            if (!suppressClick) return;
+            suppressClick = false;
+            event.preventDefault();
+            event.stopPropagation();
+          },
+          true
+        );
+
+        document.addEventListener('dragstart', (event) => {
+          if (event.target.closest('#content')) event.preventDefault();
+        });
+
+        let resizeTimer = 0;
+        window.addEventListener('resize', () => {
+          window.clearTimeout(resizeTimer);
+          resizeTimer = window.setTimeout(build, 200);
+        });
+
+        const start = () => {
+          resetStyles();
+          build();
+        };
+
+        if (document.readyState === 'complete') {
+          start();
+        } else {
+          window.addEventListener('load', start);
+        }
+      })();
+    </script>
   </body>
 </html>
